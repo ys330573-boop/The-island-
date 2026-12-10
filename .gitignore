@@ -1,0 +1,4 @@
+# Only the built game package is published (Vercel serves this repo).
+# The working project (backups, decks, manifests, zip) stays local.
+/HI03H11_L01_S02_Sanyuktakshar/*
+!/HI03H11_L01_S02_Sanyuktakshar/HI03H11_L01_S02/

@@ -4431,8 +4431,21 @@ body.s02-bg-meadow, body.s02-bg-plain{ background:#92E2FD url("assets/Images/bg_
              radial-gradient(circle at 48% 42%,var(--pl) 0%,var(--p) 58%,var(--pd) 88%,rgba(255,255,255,.92) 99%);
   box-shadow:inset 0 0 0 3px rgba(255,255,255,.75),inset 0 -8px 18px rgba(255,255,255,.35),0 14px 26px rgba(10,40,90,.22); }
 .sg-card.uw-land .bb-ball[data-l]::after{ opacity:.35; }
+.sg-card.uw-land .bb-ball[data-l]{ background:none !important; }
+.sg-card.uw-land .bb-ball[data-l]::before{ display:block; z-index:0; opacity:.72;
+  background:radial-gradient(ellipse 30% 21% at 33% 22%,rgba(255,255,255,.95),rgba(255,255,255,0) 100%),
+             radial-gradient(ellipse 11% 8% at 72% 79%,rgba(255,255,255,.7),rgba(255,255,255,0) 100%),
+             radial-gradient(circle at 48% 42%,var(--pl) 0%,var(--p) 58%,var(--pd) 88%,rgba(255,255,255,.92) 99%); }
 .sg-card.uw-land .bb-ball[data-l] .ink-glyph{ color:#1b2a63; text-shadow:0 0 6px rgba(255,255,255,.85),0 0 2px #fff; }
-.sg-card.uw-land .bb-board .sg-title{ color:#D81B6A; text-shadow:0 4px 0 #8A0F45, 0 0 2px #fff, 0 6px 14px rgba(120,0,60,.25); }
+/* [cover-uw-title2] user 2026-12-22 (reference picture): the title as a glossy light-blue pill with a white rim, the text dark
+   navy with a white outline; and the letter bubbles a little more see-through (the fill on ::before at .72, the letter stays solid) */
+.sg-card.uw-land .bb-board::before{ background:linear-gradient(180deg, #d6f0ff 0%, #96d2fa 45%, #5aaff0 100%); border:5px solid #fff;
+  box-shadow:inset 0 4px 8px rgba(255,255,255,.85), inset 0 -8px 14px rgba(30,110,200,.30), 0 10px 22px rgba(5,40,90,.30); backdrop-filter:none; }
+.sg-card.uw-land .bb-board .sg-title{ color:#1C3685;
+  text-shadow:2px 0 0 #fff, -2px 0 0 #fff, 0 2px 0 #fff, 0 -2px 0 #fff, 1.5px 1.5px 0 #fff, -1.5px 1.5px 0 #fff, 1.5px -1.5px 0 #fff, -1.5px -1.5px 0 #fff,
+    0 4px 8px rgba(10,50,120,.35); }
+.sg-card.uw-land .bb-w.bb-lit{ animation:uwLit2 .95s ease-out; }   /* the words light up blue (not yellow: navy -> yellow passes grey) */
+@keyframes uwLit2{ 0%{ transform:none; } 30%{ transform:scale(1.14) translateY(-4px); color:#2F74F0; } 100%{ transform:none; } }
 /* [cover-var] user 2026-12-22 (the SME did not like the cover): three variations, chosen with ?cv=a|b|c (default: the
    cover as it was). All three: the Play button stays the same art but is bigger and gets slow ripple rings once it is
    active, and the four conjunct bubbles are faded (softer colour, smaller, see-through) so the eye goes to Play.

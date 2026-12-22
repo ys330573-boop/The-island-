@@ -1116,7 +1116,7 @@
         "level1": {
           "tutorial": {
             "rows": [
-              ".....KF....",
+              "...TTKF....",
               "....K......"
             ],
             "cur": "K"
@@ -1135,7 +1135,7 @@
               "rows": [
                 "TTKKTTKKTTK",
                 "KTTKKTTKKTT",
-                "KKFTT.KKFTT"
+                "KKFTTKFKKFT"
               ]
             },
             {
@@ -1152,7 +1152,7 @@
               "rows": [
                 "GGKKTTGGKKT",
                 "KTTGGKKTTGG",
-                "KKGTTKGGTKK",
+                "KKFTTKGGFKK",
                 ".GGF.KK.FTT"
               ]
             },
@@ -1173,7 +1173,7 @@
                 "KTTGGSSKKTT",
                 "GGSSK.TTGGS",
                 "TKK.SS.GGKK",
-                ".FTT.GF.K.."
+                ".FTTFGF.KF."
               ]
             }
           ]
@@ -1248,6 +1248,116 @@
               }
             }
           ]
+        },
+        "level3": {
+          "missions": [
+            {
+              "words": [
+                {
+                  "w": "कक्षा",
+                  "pre": "क",
+                  "fill": "क्ष",
+                  "post": "ा",
+                  "audio": "vo_name_kaksha"
+                },
+                {
+                  "w": "त्रिकोण",
+                  "pre": "",
+                  "fill": "त्र",
+                  "post": "िकोण",
+                  "audio": "vo_name_trikon"
+                },
+                {
+                  "w": "पत्र",
+                  "pre": "प",
+                  "fill": "त्र",
+                  "post": "",
+                  "audio": "vo_name_patra"
+                },
+                {
+                  "w": "ज्ञानी",
+                  "pre": "",
+                  "fill": "ज्ञ",
+                  "post": "ानी",
+                  "audio": "vo_name_gyaani"
+                },
+                {
+                  "w": "श्रमिक",
+                  "pre": "",
+                  "fill": "श्र",
+                  "post": "मिक",
+                  "audio": "vo_name_shramik"
+                }
+              ],
+              "order": [
+                "त्र",
+                "क्ष",
+                "श्र",
+                "त्र",
+                "ज्ञ"
+              ]
+            },
+            {
+              "words": [
+                {
+                  "w": "चित्र",
+                  "pre": "चि",
+                  "fill": "त्र",
+                  "post": "",
+                  "audio": "vo_name_chitra"
+                },
+                {
+                  "w": "क्षमा",
+                  "pre": "",
+                  "fill": "क्ष",
+                  "post": "मा",
+                  "audio": "vo_name_kshama"
+                },
+                {
+                  "w": "आश्रम",
+                  "pre": "आ",
+                  "fill": "श्र",
+                  "post": "म",
+                  "audio": "vo_name_ashram"
+                },
+                {
+                  "w": "पक्षी",
+                  "pre": "प",
+                  "fill": "क्ष",
+                  "post": "ी",
+                  "audio": "vo_name_pakshi"
+                },
+                {
+                  "w": "यज्ञ",
+                  "pre": "य",
+                  "fill": "ज्ञ",
+                  "post": "",
+                  "audio": "vo_name_yagya"
+                }
+              ],
+              "order": [
+                "ज्ञ",
+                "क्ष",
+                "त्र",
+                "क्ष",
+                "श्र"
+              ]
+            }
+          ],
+          "tutorial": {
+            "words": [
+              {
+                "w": "आश्रम",
+                "pre": "आ",
+                "fill": "श्र",
+                "post": "म",
+                "audio": "vo_name_ashram"
+              }
+            ],
+            "order": [
+              "श्र"
+            ]
+          }
         }
       }
     },

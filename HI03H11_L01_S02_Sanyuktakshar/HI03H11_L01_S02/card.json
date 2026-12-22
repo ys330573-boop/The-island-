@@ -52,7 +52,7 @@
   },
   "phase_distribution": {
     "tutorial": 3,
-    "guided": 9,
+    "guided": 10,
     "independent": 10
   },
   "scaffold_rules": {
@@ -1033,6 +1033,152 @@
         "hint3_hand": true,
         "scene_img": "scn_kitab_pakshiyan",
         "scene_emoji": "📖"
+      }
+    },
+    {
+      "id": "G10",
+      "phase": "guided",
+      "eis": "enactive",
+      "type": "BUBBLE_POP",
+      "prompt_hi": "तोप के अक्षर वाले शब्द-बुलबुले फोड़िए।",
+      "audio": {},
+      "data": {
+        "level1": {
+          "tutorial": {
+            "rows": [
+              ".....KF....",
+              "....K......"
+            ],
+            "cur": "K"
+          },
+          "rounds": [
+            {
+              "id": "1A",
+              "letters": [
+                "K",
+                "T"
+              ],
+              "start": [
+                "K",
+                "T"
+              ],
+              "rows": [
+                "TTKKTTKKTTK",
+                "KTTKKTTKKTT",
+                "KKFTT.KKFTT"
+              ]
+            },
+            {
+              "id": "1B",
+              "letters": [
+                "K",
+                "T",
+                "G"
+              ],
+              "start": [
+                "T",
+                "G"
+              ],
+              "rows": [
+                "GGKKTTGGKKT",
+                "KTTGGKKTTGG",
+                "KKGTTKGGTKK",
+                ".GGF.KK.FTT"
+              ]
+            },
+            {
+              "id": "1C",
+              "letters": [
+                "K",
+                "T",
+                "G",
+                "S"
+              ],
+              "start": [
+                "T",
+                "S"
+              ],
+              "rows": [
+                "SSKKTTGGSSK",
+                "KTTGGSSKKTT",
+                "GGSSK.TTGGS",
+                "TKK.SS.GGKK",
+                ".FTT.GF.K.."
+              ]
+            }
+          ]
+        },
+        "level2": {
+          "tutorial": {
+            "t": "क्ष",
+            "words": [
+              "पत्र",
+              "कक्षा",
+              "ज्ञान"
+            ]
+          },
+          "missions": [
+            {
+              "t": "क्ष",
+              "slots": [
+                "पत्र",
+                "कक्षा",
+                "ज्ञान",
+                "रक्षा",
+                "श्रमिक",
+                "परीक्षा"
+              ]
+            },
+            {
+              "t": "त्र",
+              "slots": [
+                "मित्र",
+                "कक्षा",
+                "पत्र",
+                "ज्ञान",
+                "चित्र",
+                "श्रमिक"
+              ],
+              "rock": {
+                "x": 666,
+                "y": 440,
+                "r": 34
+              }
+            },
+            {
+              "t": "ज्ञ",
+              "slots": [
+                "ज्ञान",
+                "रक्षा",
+                "चित्र",
+                "विज्ञान",
+                "अज्ञान",
+                "श्रमिक"
+              ],
+              "rock": {
+                "x": 520,
+                "y": 420,
+                "r": 34
+              }
+            },
+            {
+              "t": "श्र",
+              "slots": [
+                "कक्षा",
+                "श्रम",
+                "मित्र",
+                "आश्रम",
+                "श्रमिक",
+                "विज्ञान"
+              ],
+              "rock": {
+                "x": 812,
+                "y": 420,
+                "r": 34
+              }
+            }
+          ]
+        }
       }
     },
     {

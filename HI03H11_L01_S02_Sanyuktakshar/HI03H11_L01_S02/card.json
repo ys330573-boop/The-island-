@@ -80,9 +80,7 @@
     "hint_shown",
     "idle_cue",
     "phase_transition",
-    "lesson_completed",
-    "quest_item",
-    "quest_stage_complete"
+    "lesson_completed"
   ],
   "_emoji_fallback": {
     "scn_kaksha": "🏫",
@@ -240,7 +238,43 @@
       "sfx_correct": "assets/Audio/sfx_correct.ogg",
       "sfx_wrong": "assets/Audio/sfx_wrong.ogg",
       "sfx_tap": "assets/Audio/sfx_tap.ogg",
-      "sfx_pop": "assets/Audio/sfx_pop.ogg"
+      "sfx_pop": "assets/Audio/sfx_pop.ogg",
+      "vo_g10_hello": "assets/Audio/vo_g10_hello.ogg",
+      "vo_g10_l1_start": "assets/Audio/vo_g10_l1_start.ogg",
+      "vo_g10_l1_round": "assets/Audio/vo_g10_l1_round.ogg",
+      "vo_g10_t1_aim": "assets/Audio/vo_g10_t1_aim.ogg",
+      "vo_g10_t1_fire": "assets/Audio/vo_g10_t1_fire.ogg",
+      "vo_g10_t1_done": "assets/Audio/vo_g10_t1_done.ogg",
+      "vo_g10_stick": "assets/Audio/vo_g10_stick.ogg",
+      "vo_g10_pop": "assets/Audio/vo_g10_pop.ogg",
+      "vo_g10_free": "assets/Audio/vo_g10_free.ogg",
+      "vo_g10_free_many": "assets/Audio/vo_g10_free_many.ogg",
+      "vo_g10_next_round": "assets/Audio/vo_g10_next_round.ogg",
+      "vo_g10_l1_all": "assets/Audio/vo_g10_l1_all.ogg",
+      "vo_g10_l1_hint1": "assets/Audio/vo_g10_l1_hint1.ogg",
+      "vo_g10_l1_hint2": "assets/Audio/vo_g10_l1_hint2.ogg",
+      "vo_g10_l1_hint2_setup": "assets/Audio/vo_g10_l1_hint2_setup.ogg",
+      "vo_g10_hint3": "assets/Audio/vo_g10_hint3.ogg",
+      "vo_g10_retry": "assets/Audio/vo_g10_retry.ogg",
+      "vo_g10_l1_done": "assets/Audio/vo_g10_l1_done.ogg",
+      "vo_g10_t2_fire": "assets/Audio/vo_g10_t2_fire.ogg",
+      "vo_g10_t2_done": "assets/Audio/vo_g10_t2_done.ogg",
+      "vo_g10_ksh": "assets/Audio/vo_g10_ksh.ogg",
+      "vo_g10_tr": "assets/Audio/vo_g10_tr.ogg",
+      "vo_g10_gy": "assets/Audio/vo_g10_gy.ogg",
+      "vo_g10_shr": "assets/Audio/vo_g10_shr.ogg",
+      "vo_g10_correct_1": "assets/Audio/vo_g10_correct_1.ogg",
+      "vo_g10_correct_2": "assets/Audio/vo_g10_correct_2.ogg",
+      "vo_g10_correct_3": "assets/Audio/vo_g10_correct_3.ogg",
+      "vo_g10_wrong": "assets/Audio/vo_g10_wrong.ogg",
+      "vo_g10_rock": "assets/Audio/vo_g10_rock.ogg",
+      "vo_g10_miss": "assets/Audio/vo_g10_miss.ogg",
+      "vo_g10_l2_hint1": "assets/Audio/vo_g10_l2_hint1.ogg",
+      "vo_g10_l2_hint2": "assets/Audio/vo_g10_l2_hint2.ogg",
+      "vo_g10_next_letter": "assets/Audio/vo_g10_next_letter.ogg",
+      "vo_g10_l2_all": "assets/Audio/vo_g10_l2_all.ogg",
+      "vo_g10_l2_done": "assets/Audio/vo_g10_l2_done.ogg",
+      "vo_g10_final": "assets/Audio/vo_g10_final.ogg"
     },
     "audio_text": {
       "vo_t1_c1": "जैसे- क्ष- कक्षा में क्ष की ध्वनि सुनाई देती है। बोलकर देखिए।",
@@ -374,7 +408,43 @@
       "vo_c_ok_gyaan": "शाबाश! ज्ञ लगाने से सही शब्द बना, ज्ञान।",
       "vo_c_ok_shram": "शाबाश! श्र लगाने से सही शब्द बना, श्रम।",
       "vo_c_done": "वाह! आपने कमाल कर दिया! गुफा का दरवाज़ा खुल गया और हमें आखिरी पन्ना भी मिल गया।",
-      "vo_q_finale": "शाबाश दोस्त! तुमने चारों चुनौतियाँ पूरी कर लीं और मेरी जादुई पुस्तक के सभी पन्ने ढूँढ़ लिए। अब तुम हो अक्षर चैंपियन!"
+      "vo_q_finale": "शाबाश दोस्त! तुमने चारों चुनौतियाँ पूरी कर लीं और मेरी जादुई पुस्तक के सभी पन्ने ढूँढ़ लिए। अब तुम हो अक्षर चैंपियन!",
+      "vo_g10_hello": "नमस्ते दोस्तो! बुलबुलों में मछलियाँ फँस गई हैं। चलो, उन्हें बचाते हैं!",
+      "vo_g10_l1_start": "एक जैसे तीन अक्षर मिलाकर मछलियाँ बचाओ!",
+      "vo_g10_l1_round": "मछलियों के पास एक जैसे तीन अक्षर मिलाओ!",
+      "vo_g10_t1_aim": "क्ष के बुलबुलों की ओर छुओ।",
+      "vo_g10_t1_fire": "निशाना दिख गया। अब उँगली उठाओ।",
+      "vo_g10_t1_done": "एक जैसे तीन अक्षर मिले। मछली आज़ाद!",
+      "vo_g10_stick": "गोला जुड़ गया। अब तीन मिलाओ।",
+      "vo_g10_pop": "एक जैसे अक्षर! बहुत बढ़िया!",
+      "vo_g10_free": "मछली आज़ाद!",
+      "vo_g10_free_many": "वाह! मछलियाँ आज़ाद!",
+      "vo_g10_next_round": "शाबाश! अब अगला सफ़र!",
+      "vo_g10_l1_all": "शाबाश! सारी मछलियाँ बच गईं!",
+      "vo_g10_l1_hint1": "गोले का अक्षर देखो। वैसा गुच्छा ढूँढो।",
+      "vo_g10_l1_hint2": "चमकते घेरे पर निशाना लगाओ।",
+      "vo_g10_l1_hint2_setup": "यहाँ जगह बनाओ।",
+      "vo_g10_hint3": "निशाना तैयार। अब तोप को छुओ!",
+      "vo_g10_retry": "बुलबुले नीचे आ गए! कोई बात नहीं, फिर से कोशिश करते हैं।",
+      "vo_g10_l1_done": "स्तर एक पूरा! तीनों सफ़र की मछलियाँ बच गईं!",
+      "vo_g10_t2_fire": "कक्षा में क्ष है। अब उँगली उठाओ।",
+      "vo_g10_t2_done": "सही शब्द पर एक शॉट! तीन जोड़ना नहीं है।",
+      "vo_g10_ksh": "तोप पर क्ष है। क्ष वाला शब्द छुओ।",
+      "vo_g10_tr": "तोप पर त्र है। त्र वाला शब्द छुओ।",
+      "vo_g10_gy": "तोप पर ज्ञ है। ज्ञ वाला शब्द छुओ।",
+      "vo_g10_shr": "तोप पर श्र है। श्र वाला शब्द छुओ।",
+      "vo_g10_correct_1": "वाह! मछली आज़ाद!",
+      "vo_g10_correct_2": "शाबाश! एक और!",
+      "vo_g10_correct_3": "बहुत बढ़िया!",
+      "vo_g10_wrong": "इस शब्द में यह अक्षर नहीं है। फिर से कोशिश करो!",
+      "vo_g10_rock": "पत्थर बीच में है। दूसरी तरफ़ से निशाना लगाओ।",
+      "vo_g10_miss": "फिर से निशाना लगाओ।",
+      "vo_g10_l2_hint1": "तोप का अक्षर देखो। उसके शब्द ढूँढो।",
+      "vo_g10_l2_hint2": "इस शब्द में यह अक्षर है। यहाँ निशाना लगाओ।",
+      "vo_g10_next_letter": "शाबाश! अब अगला अक्षर!",
+      "vo_g10_l2_all": "शाबाश! चारों अक्षर पूरे!",
+      "vo_g10_l2_done": "स्तर दो पूरा! चारों अक्षरों की मछलियाँ बच गईं!",
+      "vo_g10_final": "तुम समुद्र के रक्षक हो! सारी मछलियाँ बच गईं!"
     },
     "image": {
       "obj_chitra": "assets/Images/obj_chitra.webp",
@@ -1179,431 +1249,6 @@
             }
           ]
         }
-      }
-    },
-    {
-      "id": "R0",
-      "phase": "independent",
-      "eis": "iconic",
-      "type": "QUEST_INTRO",
-      "prompt_hi": "जादुई पुस्तक की खोज",
-      "audio": {
-        "prompt": "vo_q_intro"
-      },
-      "data": {
-        "btn": "चलो चलें"
-      }
-    },
-    {
-      "id": "M1",
-      "phase": "independent",
-      "eis": "iconic",
-      "type": "QUEST_MAP",
-      "prompt_hi": "यात्रा का नक्शा",
-      "audio": {
-        "prompt": "vo_q_map"
-      },
-      "data": {
-        "to": 0,
-        "cue_ms": {
-          "forest": 9600
-        },
-        "stops": [
-          {
-            "name": "शब्दों का जंगल",
-            "icon": "forest"
-          },
-          {
-            "name": "सुरों की नदी",
-            "icon": "river"
-          },
-          {
-            "name": "वाक्यों का गाँव",
-            "icon": "village"
-          },
-          {
-            "name": "जादुई गुफा",
-            "icon": "cave"
-          }
-        ]
-      }
-    },
-    {
-      "id": "R1",
-      "phase": "independent",
-      "eis": "enactive",
-      "type": "QUEST_FOREST",
-      "prompt_hi": "शब्द को सही संयुक्त अक्षर वाले पेड़ पर लगाओ।",
-      "audio": {
-        "intro": "vo_f_intro",
-        "prompt": "vo_f_prompt",
-        "hint1": "vo_f_hint1",
-        "done": "vo_f_done"
-      },
-      "data": {
-        "stop": 0,
-        "stage_name": "शब्दों का जंगल",
-        "trees": [
-          {
-            "key": "ksha",
-            "label": "क्ष"
-          },
-          {
-            "key": "tra",
-            "label": "त्र"
-          },
-          {
-            "key": "gya",
-            "label": "ज्ञ"
-          },
-          {
-            "key": "shra",
-            "label": "श्र"
-          }
-        ],
-        "fruits": [
-          {
-            "w": "कक्षा",
-            "tree": "ksha",
-            "audio": "vo_name_kaksha",
-            "ok": "vo_f_ok_kaksha"
-          },
-          {
-            "w": "मित्र",
-            "tree": "tra",
-            "audio": "vo_name_mitra",
-            "ok": "vo_f_ok_mitra"
-          },
-          {
-            "w": "ज्ञान",
-            "tree": "gya",
-            "audio": "vo_name_gyaan",
-            "ok": "vo_f_ok_gyaan"
-          },
-          {
-            "w": "श्रम",
-            "tree": "shra",
-            "audio": "vo_name_shram",
-            "ok": "vo_f_ok_shram"
-          },
-          {
-            "w": "वृक्ष",
-            "tree": "ksha",
-            "audio": "vo_name_vriksh",
-            "ok": "vo_f_ok_vriksh"
-          },
-          {
-            "w": "पत्र",
-            "tree": "tra",
-            "audio": "vo_name_patra",
-            "ok": "vo_f_ok_patra"
-          },
-          {
-            "w": "यज्ञ",
-            "tree": "gya",
-            "audio": "vo_name_yagya",
-            "ok": "vo_f_ok_yagya"
-          },
-          {
-            "w": "श्रमिक",
-            "tree": "shra",
-            "audio": "vo_name_shramik",
-            "ok": "vo_f_ok_shramik"
-          }
-        ]
-      }
-    },
-    {
-      "id": "M2",
-      "phase": "independent",
-      "eis": "iconic",
-      "type": "QUEST_MAP",
-      "prompt_hi": "यात्रा का नक्शा",
-      "audio": {},
-      "data": {
-        "to": 1,
-        "stops": [
-          {
-            "name": "शब्दों का जंगल",
-            "icon": "forest"
-          },
-          {
-            "name": "सुरों की नदी",
-            "icon": "river"
-          },
-          {
-            "name": "वाक्यों का गाँव",
-            "icon": "village"
-          },
-          {
-            "name": "जादुई गुफा",
-            "icon": "cave"
-          }
-        ]
-      }
-    },
-    {
-      "id": "R2",
-      "phase": "independent",
-      "eis": "symbolic",
-      "type": "QUEST_RIVER",
-      "prompt_hi": "शब्द सुनो और अक्षर जोड़कर शब्द बनाओ।",
-      "audio": {
-        "intro": "vo_r_intro",
-        "prompt": "vo_r_prompt",
-        "done": "vo_r_done"
-      },
-      "data": {
-        "stop": 1,
-        "stage_name": "सुरों की नदी",
-        "words": [
-          {
-            "word": "त्रिकोण",
-            "parts": [
-              "त्रि",
-              "को",
-              "ण"
-            ],
-            "audio": "vo_r_w1",
-            "name": "vo_name_trikon",
-            "tiles": [
-              {
-                "t": "को",
-                "audio": "vo_syl_ko"
-              },
-              {
-                "t": "क्ष",
-                "audio": "vo_conj_ksha"
-              },
-              {
-                "t": "त्रि",
-                "audio": "vo_syl_tri"
-              },
-              {
-                "t": "ण",
-                "audio": "vo_syl_na"
-              },
-              {
-                "t": "ति",
-                "audio": "vo_syl_ti"
-              }
-            ]
-          },
-          {
-            "word": "आश्रम",
-            "parts": [
-              "आ",
-              "श्र",
-              "म"
-            ],
-            "audio": "vo_r_w2",
-            "name": "vo_name_ashram",
-            "tiles": [
-              {
-                "t": "श",
-                "audio": "vo_syl_sha"
-              },
-              {
-                "t": "म",
-                "audio": "vo_syl_ma"
-              },
-              {
-                "t": "आ",
-                "audio": "vo_syl_aa"
-              },
-              {
-                "t": "त्र",
-                "audio": "vo_conj_tra"
-              },
-              {
-                "t": "श्र",
-                "audio": "vo_conj_shra"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "M3",
-      "phase": "independent",
-      "eis": "iconic",
-      "type": "QUEST_MAP",
-      "prompt_hi": "यात्रा का नक्शा",
-      "audio": {},
-      "data": {
-        "to": 2,
-        "stops": [
-          {
-            "name": "शब्दों का जंगल",
-            "icon": "forest"
-          },
-          {
-            "name": "सुरों की नदी",
-            "icon": "river"
-          },
-          {
-            "name": "वाक्यों का गाँव",
-            "icon": "village"
-          },
-          {
-            "name": "जादुई गुफा",
-            "icon": "cave"
-          }
-        ]
-      }
-    },
-    {
-      "id": "R3",
-      "phase": "independent",
-      "eis": "symbolic",
-      "type": "QUEST_VILLAGE",
-      "prompt_hi": "सही शब्द चुनकर वाक्य पूरा करो।",
-      "audio": {
-        "prompt": "vo_v_prompt",
-        "hint1": "vo_v_hint1",
-        "hint2": "vo_v_hint2",
-        "done": "vo_v_done"
-      },
-      "data": {
-        "stop": 2,
-        "stage_name": "वाक्यों का गाँव",
-        "houses": [
-          {
-            "pre": "रीना कल गणित की",
-            "post": "देगी।",
-            "answer": "परीक्षा",
-            "options": [
-              "कक्षा",
-              "परीक्षा",
-              "इच्छा"
-            ],
-            "ok": "vo_v_q1_ok"
-          },
-          {
-            "pre": "हमें अपने माता-पिता की",
-            "post": "का पालन करना चाहिए।",
-            "answer": "आज्ञा",
-            "options": [
-              "रक्षा",
-              "परीक्षा",
-              "आज्ञा"
-            ],
-            "ok": "vo_v_q2_ok"
-          }
-        ]
-      }
-    },
-    {
-      "id": "M4",
-      "phase": "independent",
-      "eis": "iconic",
-      "type": "QUEST_MAP",
-      "prompt_hi": "यात्रा का नक्शा",
-      "audio": {},
-      "data": {
-        "to": 3,
-        "stops": [
-          {
-            "name": "शब्दों का जंगल",
-            "icon": "forest"
-          },
-          {
-            "name": "सुरों की नदी",
-            "icon": "river"
-          },
-          {
-            "name": "वाक्यों का गाँव",
-            "icon": "village"
-          },
-          {
-            "name": "जादुई गुफा",
-            "icon": "cave"
-          }
-        ]
-      }
-    },
-    {
-      "id": "R4",
-      "phase": "independent",
-      "eis": "symbolic",
-      "type": "QUEST_CAVE",
-      "prompt_hi": "गलत अक्षर को बदलो।",
-      "audio": {
-        "intro": "vo_c_intro",
-        "prompt": "vo_c_prompt",
-        "hint1": "vo_c_hint1",
-        "hint2": "vo_c_hint2",
-        "done": "vo_c_done"
-      },
-      "data": {
-        "stop": 3,
-        "stage_name": "जादुई गुफा",
-        "hint3_hand": true,
-        "options": [
-          "क्ष",
-          "त्र",
-          "ज्ञ",
-          "श्र"
-        ],
-        "items": [
-          {
-            "img": "obj_patra",
-            "emoji": "✉️",
-            "segs": [
-              "प",
-              "ज्ञ"
-            ],
-            "wrong": 1,
-            "fix": "त्र",
-            "opt": "त्र",
-            "word": "पत्र",
-            "name": "vo_name_patra",
-            "ok": "vo_c_ok_patra"
-          },
-          {
-            "img": "scn_kaksha",
-            "emoji": "🏫",
-            "segs": [
-              "क",
-              "त्रा"
-            ],
-            "wrong": 1,
-            "fix": "क्षा",
-            "opt": "क्ष",
-            "word": "कक्षा",
-            "name": "vo_name_kaksha",
-            "ok": "vo_c_ok_kaksha"
-          },
-          {
-            "img": "obj_gyaan",
-            "emoji": "💡",
-            "segs": [
-              "श्रा",
-              "न"
-            ],
-            "wrong": 0,
-            "fix": "ज्ञा",
-            "opt": "ज्ञ",
-            "word": "ज्ञान",
-            "name": "vo_name_gyaan",
-            "ok": "vo_c_ok_gyaan"
-          },
-          {
-            "img": "obj_shramik",
-            "emoji": "👷",
-            "segs": [
-              "क्ष",
-              "म"
-            ],
-            "wrong": 0,
-            "fix": "श्र",
-            "opt": "श्र",
-            "word": "श्रम",
-            "name": "vo_name_shram",
-            "ok": "vo_c_ok_shram"
-          }
-        ]
       }
     },
     {

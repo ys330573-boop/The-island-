@@ -274,7 +274,8 @@
       "vo_g10_next_letter": "assets/Audio/vo_g10_next_letter.ogg",
       "vo_g10_l2_all": "assets/Audio/vo_g10_l2_all.ogg",
       "vo_g10_l2_done": "assets/Audio/vo_g10_l2_done.ogg",
-      "vo_g10_final": "assets/Audio/vo_g10_final.ogg"
+      "vo_g10_final": "assets/Audio/vo_g10_final.ogg",
+      "vo_g10_l2_clear": "assets/Audio/vo_g10_l2_clear.ogg"
     },
     "audio_text": {
       "vo_t1_c1": "जैसे- क्ष- कक्षा में क्ष की ध्वनि सुनाई देती है। बोलकर देखिए।",
@@ -444,7 +445,8 @@
       "vo_g10_next_letter": "शाबाश! अब अगला अक्षर!",
       "vo_g10_l2_all": "शाबाश! चारों अक्षर पूरे!",
       "vo_g10_l2_done": "स्तर दो पूरा! चारों अक्षरों की मछलियाँ बच गईं!",
-      "vo_g10_final": "तुम समुद्र के रक्षक हो! सारी मछलियाँ बच गईं!"
+      "vo_g10_final": "तुम समुद्र के रक्षक हो! सारी मछलियाँ बच गईं!",
+      "vo_g10_l2_clear": "अब बाकी बुलबुले भी फोड़ो!"
     },
     "image": {
       "obj_chitra": "assets/Images/obj_chitra.webp",
@@ -983,7 +985,7 @@
       "phase": "guided",
       "eis": "enactive",
       "type": "WORD_HUNT",
-      "prompt_hi": "वाक्य में संयुक्ताक्षर वाले शब्दों पर टैप कीजिए।",
+      "prompt_hi": "एक जैसे जुड़े व्यंजन वाले शब्दों पर टैप कीजिए।",
       "audio": {
         "prompt": "vo_g6_prompt",
         "hint1": "vo_g6_hint1",
@@ -1035,7 +1037,7 @@
       "phase": "guided",
       "eis": "enactive",
       "type": "WORD_HUNT",
-      "prompt_hi": "वाक्यों में संयुक्ताक्षर वाले शब्दों पर टैप कीजिए।",
+      "prompt_hi": "एक जैसे जुड़े व्यंजन वाले शब्दों पर टैप कीजिए।",
       "audio": {
         "prompt": "vo_g7_prompt",
         "hint1": "vo_g7_hint1",
@@ -1134,7 +1136,7 @@
               ],
               "rows": [
                 "TTKKTTKKTTK",
-                "KTTKKTTKKTT",
+                "KTTKFTTKKTT",
                 "KKFTTKFKKFT"
               ]
             },
@@ -1151,7 +1153,7 @@
               ],
               "rows": [
                 "GGKKTTGGKKT",
-                "KTTGGKKTTGG",
+                "KTTGGKFTTGG",
                 "KKFTTKGGFKK",
                 ".GGF.KK.FTT"
               ]
@@ -1170,8 +1172,8 @@
               ],
               "rows": [
                 "SSKKTTGGSSK",
-                "KTTGGSSKKTT",
-                "GGSSK.TTGGS",
+                "KTTGFSSKKTT",
+                "GGSSK.TTFGS",
                 "TKK.SS.GGKK",
                 ".FTTFGF.KF."
               ]

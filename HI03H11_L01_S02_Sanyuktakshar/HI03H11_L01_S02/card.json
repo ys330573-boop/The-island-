@@ -275,7 +275,8 @@
       "vo_g10_l3_start": "assets/Audio/vo_g10_l3_start.ogg",
       "vo_g10_hint1": "assets/Audio/vo_g10_hint1.ogg",
       "vo_g10_l3_hint1": "assets/Audio/vo_g10_l3_hint1.ogg",
-      "vo_g10_hint2": "assets/Audio/vo_g10_hint2.ogg"
+      "vo_g10_hint2": "assets/Audio/vo_g10_hint2.ogg",
+      "vo_g10_shabash": "assets/Audio/vo_g10_shabash.ogg"
     },
     "audio_text": {
       "vo_t1_c1": "जैसे- क्ष- कक्षा में क्ष की ध्वनि सुनाई देती है।",
@@ -446,7 +447,8 @@
       "vo_g10_l3_start": "सही जगह अक्षर लगाओ और शब्द पूरा करो!",
       "vo_g10_hint1": "यही अक्षर ढूँढो!",
       "vo_g10_l3_hint1": "सही जगह ढूँढो!",
-      "vo_g10_hint2": "यहाँ निशाना लगाओ!"
+      "vo_g10_hint2": "यहाँ निशाना लगाओ!",
+      "vo_g10_shabash": "शाबाश!"
     },
     "image": {
       "obj_chitra": "assets/Images/obj_chitra.webp",

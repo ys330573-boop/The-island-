@@ -276,7 +276,9 @@
       "vo_g10_hint1": "assets/Audio/vo_g10_hint1.ogg",
       "vo_g10_l3_hint1": "assets/Audio/vo_g10_l3_hint1.ogg",
       "vo_g10_hint2": "assets/Audio/vo_g10_hint2.ogg",
-      "vo_g10_shabash": "assets/Audio/vo_g10_shabash.ogg"
+      "vo_g10_shabash": "assets/Audio/vo_g10_shabash.ogg",
+      "vo_g10_t1_demo": "assets/Audio/vo_g10_t1_demo.ogg",
+      "vo_g10_t1_save": "assets/Audio/vo_g10_t1_save.ogg"
     },
     "audio_text": {
       "vo_t1_c1": "जैसे- क्ष- कक्षा में क्ष की ध्वनि सुनाई देती है।",
@@ -448,7 +450,9 @@
       "vo_g10_hint1": "यही अक्षर ढूँढो!",
       "vo_g10_l3_hint1": "सही जगह ढूँढो!",
       "vo_g10_hint2": "यहाँ निशाना लगाओ!",
-      "vo_g10_shabash": "शाबाश!"
+      "vo_g10_shabash": "शाबाश!",
+      "vo_g10_t1_demo": "देखिए, इस तरह से हम निशाना लगाते हैं, एक जैसे अक्षरों को मिलाओ और बुलबुले फोड़ो।",
+      "vo_g10_t1_save": "बुलबुलों के बीच फँसी हुई मछलियों को बचाओ।"
     },
     "image": {
       "obj_chitra": "assets/Images/obj_chitra.webp",
@@ -1118,7 +1122,7 @@
         "level1": {
           "tutorial": {
             "rows": [
-              "...TTKF....",
+              "...TKFKT...",
               "....K......"
             ],
             "cur": "K"
@@ -1176,36 +1180,25 @@
           },
           "missions": [
             {
-              "t": "त्र",
-              "slots": [
-                "मित्र",
-                "कक्षा",
-                "पत्र",
-                "ज्ञान",
-                "चित्र",
-                "श्रमिक"
-              ]
-            },
-            {
               "t": "ज्ञ",
               "slots": [
-                "ज्ञान",
+                "आज्ञा",
                 "रक्षा",
-                "चित्र",
+                "छात्र",
                 "विज्ञान",
                 "अज्ञान",
-                "श्रमिक"
+                "विश्राम"
               ]
             },
             {
               "t": "श्र",
               "slots": [
-                "कक्षा",
+                "परीक्षा",
                 "श्रम",
                 "मित्र",
-                "आश्रम",
-                "श्रमिक",
-                "विज्ञान"
+                "परिश्रम",
+                "श्रीमान",
+                "संज्ञा"
               ]
             }
           ]
@@ -1262,11 +1255,11 @@
           "tutorial": {
             "words": [
               {
-                "w": "आश्रम",
-                "pre": "आ",
+                "w": "श्रमिक",
+                "pre": "",
                 "fill": "श्र",
-                "post": "म",
-                "audio": "vo_name_ashram"
+                "post": "मिक",
+                "audio": "vo_name_shramik"
               }
             ],
             "order": [
